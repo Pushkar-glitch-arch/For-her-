@@ -1,3 +1,5 @@
+For You 🌸
+
 I wrote 718 lines of code. For my person.
 
 An interactive little page that ends with a flower made of the words "I love you" in 117 languages — 14,795 sentences blooming into a single flower.
@@ -9,6 +11,7 @@ Download or clone this repository.
 Open index.html in your browser. That's it — no build step. 
 
 Files:
+
 index.html — the main page (it loads love-flower.html from the same folder, so keep them together)
 love-flower.html — the flower animation
 Music (optional)
