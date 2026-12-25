@@ -13,8 +13,11 @@ Open index.html in your browser. That's it — no build step.
 Files:
 
 index.html — the main page (it loads love-flower.html from the same folder, so keep them together)
+
 love-flower.html — the flower animation
+
 Music (optional)
+
 The page can play a background song. Put your own audio file named bgm.mp3 in the same folder as index.html and it will play. Without it, everything works — just silently.
 
 Made by
